@@ -17,7 +17,7 @@
      "condition": "minecraft:block_state_property",
      "block": "im_addon:drum_kit",
      "properties": {
-      "part": "center"
+      "part": "middle"
      }
     }
    ]

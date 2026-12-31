@@ -1,39 +1,6 @@
 {
- "parent": "im_addon:block/drum_kit",
- "gui_light": "front",
- "display": {
-  "gui": {
-   "rotation": [
-    0,
-    180,
-    0
-   ],
-   "scale": [
-    0.33,
-    0.33,
-    0.33
-   ]
-  },
-  "ground": {
-   "scale": [
-    0.25,
-    0.25,
-    0.25
-   ]
-  },
-  "thirdperson_righthand": {
-   "scale": [
-    0.2,
-    0.2,
-    0.2
-   ]
-  },
-  "firstperson_righthand": {
-   "scale": [
-    0.2,
-    0.2,
-    0.2
-   ]
-  }
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "im_addon:item/icon/drum_kit"
  }
 }

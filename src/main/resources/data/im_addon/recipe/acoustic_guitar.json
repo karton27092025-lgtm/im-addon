@@ -1,1 +1,22 @@
-{"type": "minecraft:crafting_shaped", "pattern": [" S ", "PTP", "PPP"], "key": {"S": {"item": "minecraft:stick"}, "P": {"tag": "minecraft:planks"}, "T": {"item": "minecraft:string"}}, "result": {"id": "im_addon:acoustic_guitar"}}
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " S ",
+  "PTP",
+  "PPP"
+ ],
+ "key": {
+  "S": {
+   "item": "minecraft:stick"
+  },
+  "P": {
+   "tag": "minecraft:planks"
+  },
+  "T": {
+   "item": "minecraft:string"
+  }
+ },
+ "result": {
+  "id": "im_addon:acoustic_guitar"
+ }
+}

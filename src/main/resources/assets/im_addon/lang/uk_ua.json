@@ -10,5 +10,6 @@
  "item.im_addon.accordion": "Акордеон",
  "block.im_addon.drum_kit": "Барабанна установка",
  "block.im_addon.amplifier": "Підсилювач",
- "message.im_addon.amplifier": "Чутність: %s блоків"
+ "im_addon.amplifier.range": "Підсилювач: чути на %s блоків",
+ "im_addon.drums.need_sticks": "Візьми в руку барабанні палички"
 }

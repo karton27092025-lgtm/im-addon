@@ -2,10 +2,10 @@ package net.imaddon;
 
 import immersive_melodies.Items;
 import immersive_melodies.client.animation.animators.*;
-import net.minecraft.core.registries.Registries;
-import net.minecraft.resources.ResourceKey;
-import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.neoforged.bus.api.IEventBus;
@@ -16,50 +16,53 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import org.joml.Vector3f;
 
-@Mod("im_addon")
+import java.util.HashMap;
+import java.util.Map;
+import java.util.function.Supplier;
+
+@Mod(ImAddon.ID)
 public final class ImAddon {
-    private static final String ID = "im_addon";
-    private static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(ID);
-    private static final DeferredRegister.Items BLOCK_ITEMS = DeferredRegister.createItems(ID);
+    public static final String ID = "im_addon";
+    private static final Map<String, Supplier<Item>> INSTRUMENTS = new HashMap<>();
 
-    public static final DeferredBlock<AmplifierBlock> AMPLIFIER = BLOCKS.register("amplifier",
-            () -> new AmplifierBlock(BlockBehaviour.Properties.of().strength(2.0f).sound(SoundType.WOOD)));
-    public static final DeferredBlock<DrumKitBlock> DRUM_KIT = BLOCKS.register("drum_kit",
-            () -> new DrumKitBlock(BlockBehaviour.Properties.of().strength(1.5f).sound(SoundType.WOOD).noOcclusion()));
-    public static final DeferredItem<BlockItem> AMPLIFIER_ITEM = BLOCK_ITEMS.registerSimpleBlockItem(AMPLIFIER);
-    public static final DeferredItem<BlockItem> DRUM_KIT_ITEM = BLOCK_ITEMS.registerSimpleBlockItem(DRUM_KIT);
+    public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(ID);
+    public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(ID);
 
-    private static final java.util.Map<String, java.util.function.Supplier<net.minecraft.world.item.Item>> INSTRUMENTS = new java.util.HashMap<>();
+    public static final DeferredBlock<Block> AMPLIFIER = BLOCKS.register("amplifier", () -> new AmplifierBlock(
+            BlockBehaviour.Properties.of().strength(2.0f).sound(SoundType.METAL).noOcclusion()));
+    public static final DeferredBlock<Block> DRUM_KIT = BLOCKS.register("drum_kit", () -> new DrumKitBlock(
+            BlockBehaviour.Properties.of().strength(1.5f).sound(SoundType.WOOD).noOcclusion()));
+    public static final DeferredItem<BlockItem> AMPLIFIER_ITEM = ITEMS.registerSimpleBlockItem(AMPLIFIER);
+    public static final DeferredItem<BlockItem> DRUM_KIT_ITEM = ITEMS.registerSimpleBlockItem(DRUM_KIT);
+
+    public ImAddon(IEventBus bus) {
+        add("acoustic_guitar", new LuteAnimator(), 300, 0f, 0f, 0.5f);
+        add("electric_guitar", new ElectricGuitarAnimator(), 500, 0f, 0f, 0.6f);
+        add("xylophone", new MalletAnimator(), 200, 0f, 0.25f, 0.6f);
+        add("drums", new DrumAnimator(), 300, 0f, 0.25f, 0.6f);
+        add("bass_guitar", new LuteAnimator(), 400, 0f, 0.1f, 0.6f);
+        add("violin", new VielleAnimator(), 150, 0f, 0.1f, 0.6f);
+        add("saxophone", new TrumpetAnimator(), 150, 0f, 0.1f, 0.6f);
+        add("harp", new LuteAnimator(), 600, 0f, 0.1f, 0.6f);
+        add("accordion", new AccordionAnimator(), 100, 0f, 0.1f, 0.6f);
+        BLOCKS.register(bus);
+        ITEMS.register(bus);
+        bus.addListener((BuildCreativeModeTabContentsEvent event) -> {
+            if (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
+                event.accept(AMPLIFIER_ITEM.get());
+                event.accept(DRUM_KIT_ITEM.get());
+            }
+        });
+    }
+
+    private static void add(String name, Animator animator, long sustain, float x, float y, float z) {
+        INSTRUMENTS.put(name, Items.register(ID, name, animator, sustain, new Vector3f(x, y, z)));
+    }
 
     public static String idOf(Object item) {
-        for (var entry : INSTRUMENTS.entrySet()) {
+        for (Map.Entry<String, Supplier<Item>> entry : INSTRUMENTS.entrySet()) {
             if (entry.getValue().get() == item) return entry.getKey();
         }
         return null;
-    }
-
-    public ImAddon(IEventBus bus) {
-        BLOCKS.register(bus);
-        BLOCK_ITEMS.register(bus);
-        bus.addListener(this::addToTab);
-
-        INSTRUMENTS.put("acoustic_guitar", Items.register(ID, "acoustic_guitar", new LuteAnimator(), 300, new Vector3f(0.0f, 0.0f, 0.5f)));
-        INSTRUMENTS.put("electric_guitar", Items.register(ID, "electric_guitar", new ElectricGuitarAnimator(), 500, new Vector3f(0.0f, 0.0f, 0.6f)));
-        INSTRUMENTS.put("xylophone", Items.register(ID, "xylophone", new MalletAnimator(), 200, new Vector3f(0.0f, 0.25f, 0.6f)));
-        INSTRUMENTS.put("drums", Items.register(ID, "drums", new DrumAnimator(), 300, new Vector3f(0.0f, 0.25f, 0.6f)));
-        INSTRUMENTS.put("bass_guitar", Items.register(ID, "bass_guitar", new LuteAnimator(), 400, new Vector3f(0.0f, 0.1f, 0.6f)));
-        INSTRUMENTS.put("violin", Items.register(ID, "violin", new VielleAnimator(), 150, new Vector3f(0.0f, 0.1f, 0.6f)));
-        INSTRUMENTS.put("saxophone", Items.register(ID, "saxophone", new TrumpetAnimator(), 150, new Vector3f(0.0f, 0.1f, 0.6f)));
-        INSTRUMENTS.put("harp", Items.register(ID, "harp", new LuteAnimator(), 600, new Vector3f(0.0f, 0.1f, 0.6f)));
-        INSTRUMENTS.put("accordion", Items.register(ID, "accordion", new AccordionAnimator(), 100, new Vector3f(0.0f, 0.1f, 0.6f)));
-    }
-
-    private void addToTab(BuildCreativeModeTabContentsEvent event) {
-        var tab = ResourceKey.create(Registries.CREATIVE_MODE_TAB,
-                ResourceLocation.fromNamespaceAndPath("immersive_melodies", "immersive_melodies"));
-        if (event.getTabKey().equals(tab)) {
-            event.accept(AMPLIFIER_ITEM.get());
-            event.accept(DRUM_KIT_ITEM.get());
-        }
     }
 }

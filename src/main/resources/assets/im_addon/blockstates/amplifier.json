@@ -1,50 +1,50 @@
 {
  "variants": {
-  "facing=north,power=1": {
+  "facing=north,level=1": {
    "model": "im_addon:block/amplifier",
    "y": 0
   },
-  "facing=north,power=2": {
+  "facing=north,level=2": {
    "model": "im_addon:block/amplifier",
    "y": 0
   },
-  "facing=north,power=3": {
+  "facing=north,level=3": {
    "model": "im_addon:block/amplifier",
    "y": 0
   },
-  "facing=east,power=1": {
+  "facing=east,level=1": {
    "model": "im_addon:block/amplifier",
    "y": 90
   },
-  "facing=east,power=2": {
+  "facing=east,level=2": {
    "model": "im_addon:block/amplifier",
    "y": 90
   },
-  "facing=east,power=3": {
+  "facing=east,level=3": {
    "model": "im_addon:block/amplifier",
    "y": 90
   },
-  "facing=south,power=1": {
+  "facing=south,level=1": {
    "model": "im_addon:block/amplifier",
    "y": 180
   },
-  "facing=south,power=2": {
+  "facing=south,level=2": {
    "model": "im_addon:block/amplifier",
    "y": 180
   },
-  "facing=south,power=3": {
+  "facing=south,level=3": {
    "model": "im_addon:block/amplifier",
    "y": 180
   },
-  "facing=west,power=1": {
+  "facing=west,level=1": {
    "model": "im_addon:block/amplifier",
    "y": 270
   },
-  "facing=west,power=2": {
+  "facing=west,level=2": {
    "model": "im_addon:block/amplifier",
    "y": 270
   },
-  "facing=west,power=3": {
+  "facing=west,level=3": {
    "model": "im_addon:block/amplifier",
    "y": 270
   }

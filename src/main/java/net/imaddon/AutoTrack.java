@@ -5,7 +5,6 @@ import java.util.List;
 import java.util.Locale;
 import java.util.regex.Pattern;
 
-/** Підбирає доріжки пісні за їхніми назвами. Порожній список: мод грає все, як раніше. */
 public final class AutoTrack {
     private static String regex(String id) {
         return switch (id) {
@@ -23,23 +22,23 @@ public final class AutoTrack {
     }
 
     public static List<Integer> pick(String id, List<String> names) {
-        List<Integer> found = match(regex(id), names);
-        if (found.isEmpty() && id.endsWith("_guitar") && !id.startsWith("bass")) {
-            // доріжки названі просто "Guitar 1", "Guitar 2": перша акустиці, решта електро
-            List<Integer> any = match("^(?!.*bass).*(guitar|gtr)", names);
-            if (!any.isEmpty()) {
-                found = id.startsWith("acoustic") || any.size() == 1 ? any.subList(0, 1) : any.subList(1, any.size());
+        List<Integer> result = match(regex(id), names);
+        if (result.isEmpty() && id.endsWith("_guitar") && !id.startsWith("bass")) {
+            List<Integer> guitars = match("^(?!.*bass).*(guitar|gtr)", names);
+            if (!guitars.isEmpty()) {
+                result = id.startsWith("acoustic") || guitars.size() == 1
+                        ? guitars.subList(0, 1) : guitars.subList(1, guitars.size());
             }
         }
-        return new ArrayList<>(found);
+        return new ArrayList<>(result);
     }
 
     private static List<Integer> match(String regex, List<String> names) {
         Pattern pattern = Pattern.compile(regex);
-        List<Integer> result = new ArrayList<>();
+        List<Integer> found = new ArrayList<>();
         for (int i = 0; i < names.size(); i++) {
-            if (pattern.matcher(names.get(i).toLowerCase(Locale.ROOT)).find()) result.add(i);
+            if (pattern.matcher(names.get(i).toLowerCase(Locale.ROOT)).find()) found.add(i);
         }
-        return result;
+        return found;
     }
 }

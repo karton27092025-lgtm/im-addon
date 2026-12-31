@@ -1,7 +1,7 @@
 pluginManagement {
     repositories {
-        gradlePluginPortal()
         maven { url = 'https://maven.neoforged.net/releases' }
+        gradlePluginPortal()
     }
 }
-rootProject.name = 'im-addon'
+rootProject.name = 'im-addon-instruments'

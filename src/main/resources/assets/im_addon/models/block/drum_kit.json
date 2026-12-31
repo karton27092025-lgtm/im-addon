@@ -1,4 +1,5 @@
 {
+ "ambientocclusion": false,
  "textures": {
   "0": "im_addon:item/palette",
   "particle": "im_addon:item/palette"

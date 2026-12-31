@@ -1,578 +1,578 @@
 {
- "acoustic_guitar.c1": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/acoustic_guitar/c1",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "acoustic_guitar.c2": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/acoustic_guitar/c2",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "acoustic_guitar.c3": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/acoustic_guitar/c3",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "acoustic_guitar.c4": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/acoustic_guitar/c4",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "acoustic_guitar.c5": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/acoustic_guitar/c5",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "acoustic_guitar.c6": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/acoustic_guitar/c6",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "acoustic_guitar.c7": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/acoustic_guitar/c7",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "acoustic_guitar.c8": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/acoustic_guitar/c8",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "electric_guitar.c1": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/electric_guitar/c1",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "electric_guitar.c2": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/electric_guitar/c2",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "electric_guitar.c3": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/electric_guitar/c3",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "electric_guitar.c4": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/electric_guitar/c4",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "electric_guitar.c5": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/electric_guitar/c5",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "electric_guitar.c6": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/electric_guitar/c6",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "electric_guitar.c7": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/electric_guitar/c7",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "electric_guitar.c8": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/electric_guitar/c8",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "xylophone.c1": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/xylophone/c1",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "xylophone.c2": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/xylophone/c2",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "xylophone.c3": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/xylophone/c3",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "xylophone.c4": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/xylophone/c4",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "xylophone.c5": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/xylophone/c5",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "xylophone.c6": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/xylophone/c6",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "xylophone.c7": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/xylophone/c7",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "xylophone.c8": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/xylophone/c8",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "drums.c1": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/drums/c1",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "drums.c2": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/drums/c2",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "drums.c3": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/drums/c3",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "drums.c4": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/drums/c4",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "drums.c5": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/drums/c5",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "drums.c6": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/drums/c6",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "drums.c7": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/drums/c7",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "drums.c8": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/drums/c8",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "bass_guitar.c1": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/bass_guitar/c1",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "bass_guitar.c2": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/bass_guitar/c2",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "bass_guitar.c3": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/bass_guitar/c3",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "bass_guitar.c4": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/bass_guitar/c4",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "bass_guitar.c5": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/bass_guitar/c5",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "bass_guitar.c6": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/bass_guitar/c6",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "bass_guitar.c7": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/bass_guitar/c7",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "bass_guitar.c8": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/bass_guitar/c8",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "violin.c1": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/violin/c1",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "violin.c2": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/violin/c2",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "violin.c3": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/violin/c3",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "violin.c4": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/violin/c4",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "violin.c5": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/violin/c5",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "violin.c6": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/violin/c6",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "violin.c7": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/violin/c7",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "violin.c8": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/violin/c8",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "saxophone.c1": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/saxophone/c1",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "saxophone.c2": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/saxophone/c2",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "saxophone.c3": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/saxophone/c3",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "saxophone.c4": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/saxophone/c4",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "saxophone.c5": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/saxophone/c5",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "saxophone.c6": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/saxophone/c6",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "saxophone.c7": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/saxophone/c7",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "saxophone.c8": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/saxophone/c8",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "harp.c1": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/harp/c1",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "harp.c2": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/harp/c2",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "harp.c3": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/harp/c3",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "harp.c4": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/harp/c4",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "harp.c5": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/harp/c5",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "harp.c6": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/harp/c6",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "harp.c7": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/harp/c7",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "harp.c8": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/harp/c8",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "accordion.c1": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/accordion/c1",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "accordion.c2": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/accordion/c2",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "accordion.c3": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/accordion/c3",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "accordion.c4": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/accordion/c4",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "accordion.c5": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/accordion/c5",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "accordion.c6": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/accordion/c6",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "accordion.c7": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/accordion/c7",
-    "attenuation_distance": 32
-   }
-  ]
- },
- "accordion.c8": {
-  "sounds": [
-   {
-    "name": "im_addon:instruments/accordion/c8",
-    "attenuation_distance": 32
-   }
-  ]
- }
+  "acoustic_guitar.c1": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/acoustic_guitar/c1",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "acoustic_guitar.c2": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/acoustic_guitar/c2",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "acoustic_guitar.c3": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/acoustic_guitar/c3",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "acoustic_guitar.c4": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/acoustic_guitar/c4",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "acoustic_guitar.c5": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/acoustic_guitar/c5",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "acoustic_guitar.c6": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/acoustic_guitar/c6",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "acoustic_guitar.c7": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/acoustic_guitar/c7",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "acoustic_guitar.c8": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/acoustic_guitar/c8",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "electric_guitar.c1": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/electric_guitar/c1",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "electric_guitar.c2": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/electric_guitar/c2",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "electric_guitar.c3": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/electric_guitar/c3",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "electric_guitar.c4": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/electric_guitar/c4",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "electric_guitar.c5": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/electric_guitar/c5",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "electric_guitar.c6": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/electric_guitar/c6",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "electric_guitar.c7": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/electric_guitar/c7",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "electric_guitar.c8": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/electric_guitar/c8",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "xylophone.c1": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/xylophone/c1",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "xylophone.c2": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/xylophone/c2",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "xylophone.c3": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/xylophone/c3",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "xylophone.c4": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/xylophone/c4",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "xylophone.c5": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/xylophone/c5",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "xylophone.c6": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/xylophone/c6",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "xylophone.c7": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/xylophone/c7",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "xylophone.c8": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/xylophone/c8",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "drums.c1": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/drums/c1",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "drums.c2": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/drums/c2",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "drums.c3": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/drums/c3",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "drums.c4": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/drums/c4",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "drums.c5": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/drums/c5",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "drums.c6": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/drums/c6",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "drums.c7": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/drums/c7",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "drums.c8": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/drums/c8",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "bass_guitar.c1": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/bass_guitar/c1",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "bass_guitar.c2": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/bass_guitar/c2",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "bass_guitar.c3": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/bass_guitar/c3",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "bass_guitar.c4": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/bass_guitar/c4",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "bass_guitar.c5": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/bass_guitar/c5",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "bass_guitar.c6": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/bass_guitar/c6",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "bass_guitar.c7": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/bass_guitar/c7",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "bass_guitar.c8": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/bass_guitar/c8",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "violin.c1": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/violin/c1",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "violin.c2": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/violin/c2",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "violin.c3": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/violin/c3",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "violin.c4": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/violin/c4",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "violin.c5": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/violin/c5",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "violin.c6": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/violin/c6",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "violin.c7": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/violin/c7",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "violin.c8": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/violin/c8",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "saxophone.c1": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/saxophone/c1",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "saxophone.c2": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/saxophone/c2",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "saxophone.c3": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/saxophone/c3",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "saxophone.c4": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/saxophone/c4",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "saxophone.c5": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/saxophone/c5",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "saxophone.c6": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/saxophone/c6",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "saxophone.c7": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/saxophone/c7",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "saxophone.c8": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/saxophone/c8",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "harp.c1": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/harp/c1",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "harp.c2": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/harp/c2",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "harp.c3": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/harp/c3",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "harp.c4": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/harp/c4",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "harp.c5": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/harp/c5",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "harp.c6": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/harp/c6",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "harp.c7": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/harp/c7",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "harp.c8": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/harp/c8",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "accordion.c1": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/accordion/c1",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "accordion.c2": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/accordion/c2",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "accordion.c3": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/accordion/c3",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "accordion.c4": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/accordion/c4",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "accordion.c5": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/accordion/c5",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "accordion.c6": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/accordion/c6",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "accordion.c7": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/accordion/c7",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "accordion.c8": {
+    "sounds": [
+      {
+        "name": "im_addon:instruments/accordion/c8",
+        "attenuation_distance": 32
+      }
+    ]
+  }
 }

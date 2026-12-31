@@ -14,20 +14,18 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Якщо гравець сам не вибрав доріжки, інструмент адона бере свою. */
 @Mixin(value = InstrumentItem.class, remap = false)
 public abstract class InstrumentItemMixin {
     @Inject(method = "getEnabledTracks", at = @At("RETURN"), cancellable = true, remap = false)
-    private void imaddon$auto(ItemStack stack, CallbackInfoReturnable<List<Integer>> cir) {
-        if (!cir.getReturnValue().isEmpty()) return;
+    private void imaddon$auto(ItemStack stack, CallbackInfoReturnable<List<Integer>> info) {
+        if (!info.getReturnValue().isEmpty()) return;
         String id = ImAddon.idOf(this);
         if (id == null) return;
-
         List<String> names = new ArrayList<>();
         for (Track track : ClientMelodyManager.getMelody(InstrumentItem.getMelody(stack)).getTracks()) {
             names.add(track.getName());
         }
         List<Integer> picked = AutoTrack.pick(id, names);
-        if (!picked.isEmpty()) cir.setReturnValue(picked);
+        if (!picked.isEmpty()) info.setReturnValue(picked);
     }
 }

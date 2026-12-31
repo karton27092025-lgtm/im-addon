@@ -1,9 +1,7 @@
 name: build
-on:
-  push:
-    paths-ignore: ['dist/**', 'ci/**']
+on: [push, workflow_dispatch]
 permissions:
-  contents: write
+  contents: read
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -16,24 +14,30 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.13'
-      - name: Build and test server start
+      - name: Download Immersive Melodies
         run: |
-          mkdir -p libs ci dist run
           url=$(curl -sfG https://api.modrinth.com/v2/project/immersive-melodies/version \
-            --data-urlencode 'loaders=["neoforge"]' --data-urlencode 'game_versions=["1.21.1"]' \
-            | jq -r '.[0].files[0].url')
-          echo "$url" > ci/dependency.txt
+            --data-urlencode 'loaders=["neoforge"]' \
+            --data-urlencode 'game_versions=["1.21.1"]' | jq -r '.[0].files[0].url')
+          echo "$url"
           curl -sfL "$url" -o libs/immersive_melodies.jar
-          status=0
-          gradle build --no-daemon --console=plain > ci/build.log 2>&1 || status=1
-          if [ $status = 0 ]; then
-            rm -f dist/*.jar; cp build/libs/*.jar dist/
-            echo eula=true > run/eula.txt
-            printf 'level-type=minecraft\\:flat\nonline-mode=false\n' > run/server.properties
-            : > ci/server.log
-            (for i in $(seq 1 120); do sleep 5; grep -q 'Done (' ci/server.log && break; done; sleep 5; echo stop) \
-              | timeout 900 gradle runServer --no-daemon --console=plain > ci/server.log 2>&1 || true
-          fi
-          echo $status > ci/status.txt
-          git config user.name ci && git config user.email ci@users.noreply.github.com
-          git add -f ci dist && git commit -qm "build result" && git push -q
+      - run: gradle build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: im-addon
+          path: build/libs/*.jar
+      - name: Start the game once to check mixins and models
+        env:
+          IM_ADDON_SMOKE: '1'
+        run: |
+          mkdir -p run
+          printf 'onboardAccessibility:false\n' > run/options.txt
+          timeout 900 xvfb-run -a gradle runClient > client.log 2>&1 || true
+          grep -E 'IM_ADDON_SMOKE|Mixin apply|MixinApplyError|im_addon|Exception' client.log | head -80 || true
+          grep -q IM_ADDON_SMOKE_OK client.log
+          ! grep -E "(Missing|Unable to load|Exception loading).*im_addon|im_addon.*(missing|Missing)" client.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: client-log
+          path: client.log

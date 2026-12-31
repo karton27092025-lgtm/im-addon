@@ -1,17 +1,16 @@
 {
- "type": "minecraft:crafting_shaped",
- "pattern": [
-  "L L",
-  "S S"
- ],
- "key": {
-  "L": {
-   "item": "minecraft:leather"
-  },
-  "S": {
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
    "item": "minecraft:stick"
+  },
+  {
+   "item": "minecraft:stick"
+  },
+  {
+   "item": "minecraft:leather"
   }
- },
+ ],
  "result": {
   "id": "im_addon:drums"
  }
