@@ -11,5 +11,7 @@
  "block.im_addon.drum_kit": "Барабанна установка",
  "block.im_addon.amplifier": "Підсилювач",
  "im_addon.amplifier.range": "Підсилювач: чути на %s блоків",
- "im_addon.drums.need_sticks": "Візьми в руку барабанні палички"
+ "im_addon.drums.need_sticks": "Візьми в руку барабанні палички",
+ "im_addon.amplifier.label": "Чутність",
+ "im_addon.amplifier.release": "Відпусти %s, щоб підтвердити"
 }
