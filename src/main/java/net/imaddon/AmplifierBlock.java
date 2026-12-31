@@ -1,6 +1,9 @@
 package net.imaddon;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.network.chat.Component;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
 import net.minecraft.core.Direction;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
@@ -97,7 +100,14 @@ public class AmplifierBlock extends Block {
     protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hit) {
         BlockPos main = state.getValue(PART) == Part.MAIN ? pos : pos.relative(toOther(state));
         BlockState mainState = level.getBlockState(main);
-        if (level.isClientSide && mainState.is(this)) ClientHooks.openAmplifier(main, mainState.getValue(RANGE));
+        if (!level.isClientSide && mainState.is(this)) {
+            // клацання перемикає дальність: 64 -> 128 -> 200
+            int range = mainState.getValue(RANGE);
+            int next = range < 64 ? 64 : range < 128 ? 128 : range < 200 ? 200 : 64;
+            level.setBlock(main, mainState.setValue(RANGE, next), 3);
+            level.playSound(null, main, SoundEvents.NOTE_BLOCK_PLING.value(), SoundSource.BLOCKS, 0.8f, 0.6f + next / 200.0f);
+            player.displayClientMessage(Component.translatable("im_addon.amplifier.range", next), true);
+        }
         return InteractionResult.sidedSuccess(level.isClientSide);
     }
 }

@@ -44,7 +44,6 @@ public final class ImAddon {
         add("saxophone", new TrumpetAnimator(), 150, 0f, 0.1f, 0.6f);
         add("harp", new LuteAnimator(), 600, 0f, 0.1f, 0.6f);
         add("accordion", new AccordionAnimator(), 100, 0f, 0.1f, 0.6f);
-        bus.addListener(AmplifierRangePayload::register);
         BLOCKS.register(bus);
         ITEMS.register(bus);
         bus.addListener((BuildCreativeModeTabContentsEvent event) -> {
