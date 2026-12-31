@@ -13,5 +13,5 @@
  "im_addon.amplifier.range": "Підсилювач: чути на %s блоків",
  "im_addon.drums.need_sticks": "Візьми в руку барабанні палички",
  "im_addon.amplifier.label": "Чутність",
- "im_addon.amplifier.release": "Відпусти %s, щоб підтвердити"
+ "im_addon.amplifier.drag": "Тягни повзунок або крути коліщатко"
 }

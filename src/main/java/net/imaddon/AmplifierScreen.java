@@ -1,6 +1,8 @@
 package net.imaddon;
 
 import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.components.Button;
+import net.minecraft.network.chat.CommonComponents;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.core.BlockPos;
@@ -13,7 +15,7 @@ import net.neoforged.neoforge.network.PacketDistributor;
 import org.lwjgl.glfw.GLFW;
 
 /**
- * Повзунок як у Create: тримаєш ПКМ, ведеш мишею, відпускаєш. Розкладка повторює
+ * Повзунок як у Create: відкривається клацанням, повзунок тягнеться мишею. Розкладка повторює
  * ValueSettingsScreen з Create (код MIT). Текстури беруться з встановленого Create,
  * у мод вони не входять; без Create малюється проста латунна рамка.
  */
@@ -45,7 +47,8 @@ public class AmplifierScreen extends Screen {
         labelWidth = font.width(label());
         left = (width - (labelWidth + 14 + BAR + 10)) / 2;
         top = (height - 11) / 2;
-        warp();
+        addRenderableWidget(Button.builder(CommonComponents.GUI_DONE, button -> onClose())
+                .bounds(width / 2 - 40, top + 34, 80, 20).build());
     }
 
     private Component label() {
@@ -60,11 +63,6 @@ public class AmplifierScreen extends Screen {
         return x;
     }
 
-    private void warp() {
-        double scale = minecraft.getWindow().getGuiScale();
-        GLFW.glfwSetCursorPos(minecraft.getWindow().getWindow(), valueX(value) * scale, (top + 5) * scale);
-    }
-
     private void set(int column) {
         column = Mth.clamp(column, 0, STEPS);
         if (column == value) return;
@@ -76,8 +74,9 @@ public class AmplifierScreen extends Screen {
         }
     }
 
-    @Override
-    public void mouseMoved(double mouseX, double mouseY) {
+    private boolean dragging;
+
+    private void pick(double mouseX) {
         int best = 0;
         for (int column = 1; column <= STEPS; column++) {
             if (Math.abs(valueX(column) - mouseX) < Math.abs(valueX(best) - mouseX)) best = column;
@@ -87,28 +86,45 @@ public class AmplifierScreen extends Screen {
     }
 
     @Override
-    public boolean mouseScrolled(double mouseX, double mouseY, double scrollX, double scrollY) {
-        set(value + (int) Math.signum(scrollY) * (hasShiftDown() ? INTERVAL : 1));
-        warp();
-        return true;
+    public boolean mouseClicked(double mouseX, double mouseY, int button) {
+        int barStart = left + labelWidth + 18;
+        if (button == 0 && mouseY >= top - 4 && mouseY <= top + 15
+                && mouseX >= barStart - 6 && mouseX <= barStart + BAR + 6) {
+            dragging = true;
+            pick(mouseX);
+            return true;
+        }
+        return super.mouseClicked(mouseX, mouseY, button);
+    }
+
+    @Override
+    public boolean mouseDragged(double mouseX, double mouseY, int button, double dragX, double dragY) {
+        if (dragging) {
+            pick(mouseX);
+            return true;
+        }
+        return super.mouseDragged(mouseX, mouseY, button, dragX, dragY);
     }
 
     @Override
     public boolean mouseReleased(double mouseX, double mouseY, int button) {
-        if (minecraft.options.keyUse.matchesMouse(button)) {
-            onClose();
-            return true;
-        }
+        dragging = false;
         return super.mouseReleased(mouseX, mouseY, button);
     }
 
     @Override
-    public boolean keyReleased(int key, int scan, int modifiers) {
-        if (minecraft.options.keyUse.matches(key, scan)) {
+    public boolean mouseScrolled(double mouseX, double mouseY, double scrollX, double scrollY) {
+        set(value + (int) Math.signum(scrollY) * (hasShiftDown() ? INTERVAL : 1));
+        return true;
+    }
+
+    @Override
+    public boolean keyPressed(int key, int scan, int modifiers) {
+        if (minecraft.options.keyInventory.matches(key, scan)) {
             onClose();
             return true;
         }
-        return super.keyReleased(key, scan, modifiers);
+        return super.keyPressed(key, scan, modifiers);
     }
 
     private void part(GuiGraphics g, int x, int y, int w, int h, int u, int v, int sw, int sh) {
@@ -138,8 +154,8 @@ public class AmplifierScreen extends Screen {
 
     @Override
     public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
-        renderBackground(g, mouseX, mouseY, partialTick);
-        Component tip = Component.translatable("im_addon.amplifier.release", minecraft.options.keyUse.getTranslatedKeyMessage());
+        super.render(g, mouseX, mouseY, partialTick);
+        Component tip = Component.translatable("im_addon.amplifier.drag");
         int window = labelWidth + 14 + BAR + 10;
         int background = Math.max(window + 13, Math.max(font.width(title), font.width(tip)) + 10);
         int x = left - 11 - (background - window - 13) / 2;
