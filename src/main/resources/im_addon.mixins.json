@@ -1,0 +1,14 @@
+{
+ "required": true,
+ "package": "net.imaddon.mixin",
+ "compatibilityLevel": "JAVA_21",
+ "client": [
+  "InstrumentItemMixin",
+  "NoteSoundMixin",
+  "SoundManagerMixin",
+  "SoundAccessor"
+ ],
+ "injectors": {
+  "defaultRequire": 1
+ }
+}

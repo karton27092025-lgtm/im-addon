@@ -1,0 +1,15 @@
+{
+ "item.im_addon.acoustic_guitar": "Acoustic Guitar",
+ "item.im_addon.electric_guitar": "Electric Guitar",
+ "item.im_addon.xylophone": "Xylophone",
+ "item.im_addon.drums": "Drumsticks",
+ "item.im_addon.bass_guitar": "Bass Guitar",
+ "item.im_addon.violin": "Violin",
+ "item.im_addon.saxophone": "Saxophone",
+ "item.im_addon.harp": "Harp",
+ "item.im_addon.accordion": "Accordion",
+ "block.im_addon.drum_kit": "Drum Kit",
+ "block.im_addon.amplifier": "Amplifier",
+ "im_addon.amplifier.range": "Amplifier: audible up to %s blocks",
+ "im_addon.drums.need_sticks": "Hold drumsticks to play"
+}

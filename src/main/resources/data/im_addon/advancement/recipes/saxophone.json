@@ -1,0 +1,32 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_0": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:gold_ingot"
+     }
+    ]
+   }
+  },
+  "has_recipe": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "im_addon:saxophone"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has_0",
+   "has_recipe"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "im_addon:saxophone"
+  ]
+ }
+}

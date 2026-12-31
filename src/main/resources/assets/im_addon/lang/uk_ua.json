@@ -1,0 +1,15 @@
+{
+ "item.im_addon.acoustic_guitar": "Акустична гітара",
+ "item.im_addon.electric_guitar": "Електрогітара",
+ "item.im_addon.xylophone": "Ксилофон",
+ "item.im_addon.drums": "Барабанні палички",
+ "item.im_addon.bass_guitar": "Бас-гітара",
+ "item.im_addon.violin": "Скрипка",
+ "item.im_addon.saxophone": "Саксофон",
+ "item.im_addon.harp": "Арфа",
+ "item.im_addon.accordion": "Акордеон",
+ "block.im_addon.drum_kit": "Барабанна установка",
+ "block.im_addon.amplifier": "Підсилювач",
+ "im_addon.amplifier.range": "Підсилювач: чути на %s блоків",
+ "im_addon.drums.need_sticks": "Візьми в руку барабанні палички"
+}

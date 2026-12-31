@@ -1,0 +1,34 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="GPL-3.0"
+
+[[mixins]]
+config="im_addon.mixins.json"
+
+[[mods]]
+modId="im_addon"
+version="2.0.0"
+authors="Electric guitar by SkyPlayer / TheBlanco"
+displayName="Immersive Melodies: Band Addon"
+description="Guitars, xylophone and drums for Immersive Melodies."
+
+[[dependencies.im_addon]]
+modId="immersive_melodies"
+type="required"
+versionRange="[0.8.0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.im_addon]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.im_addon]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="AFTER"
+side="BOTH"
