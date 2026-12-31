@@ -1,3 +1,1 @@
-{
- "parent": "im_addon:block/amplifier"
-}
+{"parent": "im_addon:block/amplifier", "gui_light": "front", "display": {"gui": {"rotation": [0, 180, 0], "translation": [3.6, 0, 0], "scale": [0.45, 0.45, 0.45]}, "ground": {"scale": [0.25, 0.25, 0.25]}, "thirdperson_righthand": {"scale": [0.25, 0.25, 0.25]}, "firstperson_righthand": {"scale": [0.25, 0.25, 0.25]}}}
