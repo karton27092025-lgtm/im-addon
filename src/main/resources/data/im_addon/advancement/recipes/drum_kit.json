@@ -6,7 +6,7 @@
    "conditions": {
     "items": [
      {
-      "items": "minecraft:leather"
+      "items": "#minecraft:planks"
      }
     ]
    }
@@ -16,7 +16,7 @@
    "conditions": {
     "items": [
      {
-      "items": "#minecraft:planks"
+      "items": "minecraft:iron_ingot"
      }
     ]
    }
@@ -26,15 +26,9 @@
    "conditions": {
     "items": [
      {
-      "items": "minecraft:iron_ingot"
+      "items": "minecraft:leather"
      }
     ]
-   }
-  },
-  "has_recipe": {
-   "trigger": "minecraft:recipe_unlocked",
-   "conditions": {
-    "recipe": "im_addon:drum_kit"
    }
   }
  },
@@ -42,8 +36,7 @@
   [
    "has_0",
    "has_1",
-   "has_2",
-   "has_recipe"
+   "has_2"
   ]
  ],
  "rewards": {

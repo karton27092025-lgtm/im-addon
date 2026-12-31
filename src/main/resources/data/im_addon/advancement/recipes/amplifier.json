@@ -6,7 +6,7 @@
    "conditions": {
     "items": [
      {
-      "items": "minecraft:iron_ingot"
+      "items": "#minecraft:wool"
      }
     ]
    }
@@ -16,7 +16,7 @@
    "conditions": {
     "items": [
      {
-      "items": "#minecraft:wool"
+      "items": "minecraft:iron_ingot"
      }
     ]
    }
@@ -40,12 +40,6 @@
      }
     ]
    }
-  },
-  "has_recipe": {
-   "trigger": "minecraft:recipe_unlocked",
-   "conditions": {
-    "recipe": "im_addon:amplifier"
-   }
   }
  },
  "requirements": [
@@ -53,8 +47,7 @@
    "has_0",
    "has_1",
    "has_2",
-   "has_3",
-   "has_recipe"
+   "has_3"
   ]
  ],
  "rewards": {

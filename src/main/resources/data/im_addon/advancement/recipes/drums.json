@@ -6,44 +6,15 @@
    "conditions": {
     "items": [
      {
-      "items": "minecraft:stick"
-     }
-    ]
-   }
-  },
-  "has_1": {
-   "trigger": "minecraft:inventory_changed",
-   "conditions": {
-    "items": [
-     {
-      "items": "minecraft:stick"
-     }
-    ]
-   }
-  },
-  "has_2": {
-   "trigger": "minecraft:inventory_changed",
-   "conditions": {
-    "items": [
-     {
       "items": "minecraft:leather"
      }
     ]
-   }
-  },
-  "has_recipe": {
-   "trigger": "minecraft:recipe_unlocked",
-   "conditions": {
-    "recipe": "im_addon:drums"
    }
   }
  },
  "requirements": [
   [
-   "has_0",
-   "has_1",
-   "has_2",
-   "has_recipe"
+   "has_0"
   ]
  ],
  "rewards": {

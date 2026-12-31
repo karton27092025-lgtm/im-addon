@@ -4,7 +4,7 @@
    "model": "im_addon:block/drum_kit_side",
    "y": 0
   },
-  "facing=north,part=middle": {
+  "facing=north,part=center": {
    "model": "im_addon:block/drum_kit",
    "y": 0
   },
@@ -16,7 +16,7 @@
    "model": "im_addon:block/drum_kit_side",
    "y": 90
   },
-  "facing=east,part=middle": {
+  "facing=east,part=center": {
    "model": "im_addon:block/drum_kit",
    "y": 90
   },
@@ -28,7 +28,7 @@
    "model": "im_addon:block/drum_kit_side",
    "y": 180
   },
-  "facing=south,part=middle": {
+  "facing=south,part=center": {
    "model": "im_addon:block/drum_kit",
    "y": 180
   },
@@ -40,7 +40,7 @@
    "model": "im_addon:block/drum_kit_side",
    "y": 270
   },
-  "facing=west,part=middle": {
+  "facing=west,part=center": {
    "model": "im_addon:block/drum_kit",
    "y": 270
   },

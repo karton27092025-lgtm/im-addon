@@ -5,12 +5,17 @@ import immersive_melodies.client.animation.accessors.ModelAccessor;
 import immersive_melodies.client.animation.animators.Animator;
 import net.minecraft.world.entity.Entity;
 
+/** Обидві руки по черзі б'ють паличками. */
 public class DrumAnimator implements Animator {
     @Override
-    public <T extends Entity> void setAngles(ModelAccessor<T> a, MelodyProgress p, float time) {
-        float hit = Math.min(p.delta(), 200L) / 200.0f * p.getCurrentVolume() * 0.6f;
-        boolean left = p.getCurrentPitch() < 0.5f;
-        a.rightArmPitch(-0.8f - (left ? 0 : hit)); a.rightArmYaw(-0.1f); a.rightArmRoll(0);
-        a.leftArmPitch(-0.8f - (left ? hit : 0)); a.leftArmYaw((p.getCurrentPitch() - 0.5f) * 0.8f); a.leftArmRoll(0);
+    public <T extends Entity> void setAngles(ModelAccessor<T> accessor, MelodyProgress progress, float time) {
+        float hit = Math.min(progress.delta(), 200) / 200.0f * progress.getCurrentVolume() * 0.7f;
+        boolean left = progress.getCurrentPitch() < 0.5f;
+        accessor.leftArmPitch(-0.9f - (left ? hit : 0.0f));
+        accessor.leftArmYaw(0.2f);
+        accessor.leftArmRoll(0.0f);
+        accessor.rightArmPitch(-0.9f - (left ? 0.0f : hit));
+        accessor.rightArmYaw(-0.2f);
+        accessor.rightArmRoll(0.0f);
     }
 }

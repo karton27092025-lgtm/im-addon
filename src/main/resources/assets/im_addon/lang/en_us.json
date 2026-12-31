@@ -10,6 +10,5 @@
  "item.im_addon.accordion": "Accordion",
  "block.im_addon.drum_kit": "Drum Kit",
  "block.im_addon.amplifier": "Amplifier",
- "im_addon.amplifier.range": "Amplifier: audible up to %s blocks",
- "im_addon.drums.need_sticks": "Hold drumsticks to play"
+ "message.im_addon.amplifier": "Amplifier range: %s blocks"
 }

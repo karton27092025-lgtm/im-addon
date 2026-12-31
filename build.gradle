@@ -1,18 +1,19 @@
 plugins {
-    id 'java'
-    id 'net.neoforged.moddev' version '2.0.107'
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.78'
 }
-version = '2.0.0-neoforge-1.21.1'
+
+version = '2.0.0'
+group = 'net.imaddon'
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
 neoForge {
     version = '21.1.197'
-    runs {
-        client { client() }
-        server { server() }
-    }
+    runs { server { server() } }
     mods { im_addon { sourceSet sourceSets.main } }
 }
+
 dependencies {
-    implementation files('libs/immersive_melodies.jar')
+    implementation fileTree(dir: 'libs', include: '*.jar')
 }

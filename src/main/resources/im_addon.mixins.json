@@ -4,9 +4,7 @@
  "compatibilityLevel": "JAVA_21",
  "client": [
   "InstrumentItemMixin",
-  "NoteSoundMixin",
-  "SoundManagerMixin",
-  "SoundAccessor"
+  "SoundManagerMixin"
  ],
  "injectors": {
   "defaultRequire": 1
