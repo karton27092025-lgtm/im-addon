@@ -3,7 +3,6 @@ package net.imaddon;
 import immersive_melodies.Items;
 import immersive_melodies.client.animation.animators.*;
 import net.minecraft.world.item.BlockItem;
-import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
@@ -45,10 +44,11 @@ public final class ImAddon {
         add("saxophone", new TrumpetAnimator(), 150, 0f, 0.1f, 0.6f);
         add("harp", new LuteAnimator(), 600, 0f, 0.1f, 0.6f);
         add("accordion", new AccordionAnimator(), 100, 0f, 0.1f, 0.6f);
+        bus.addListener(AmplifierRangePayload::register);
         BLOCKS.register(bus);
         ITEMS.register(bus);
         bus.addListener((BuildCreativeModeTabContentsEvent event) -> {
-            if (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
+            if (event.getTabKey().location().toString().equals("immersive_melodies:immersive_melodies")) {
                 event.accept(AMPLIFIER_ITEM.get());
                 event.accept(DRUM_KIT_ITEM.get());
             }

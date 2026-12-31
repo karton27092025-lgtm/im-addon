@@ -7,7 +7,7 @@ config="im_addon.mixins.json"
 
 [[mods]]
 modId="im_addon"
-version="2.0.0"
+version="2.1.0"
 authors="Electric guitar by SkyPlayer / TheBlanco"
 displayName="Immersive Melodies: Band Addon"
 description="Guitars, xylophone and drums for Immersive Melodies."

@@ -32,7 +32,7 @@ public final class Stage {
         for (BlockPos pos : BlockPos.betweenClosed(center.offset(-8, -4, -8), center.offset(8, 4, 8))) {
             BlockState state = entity.level().getBlockState(pos);
             if (state.is(ImAddon.AMPLIFIER.get())) {
-                range = Math.max(range, AmplifierBlock.range(state.getValue(AmplifierBlock.LEVEL)));
+                range = Math.max(range, state.getValue(AmplifierBlock.RANGE));
             } else if (state.is(ImAddon.DRUM_KIT.get()) && pos.closerThan(center, 3.5)) {
                 drumKit = true;
             }
